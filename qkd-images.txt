@@ -1,1 +1,1 @@
-aibrix/vllm-openai:v0.10.2-aibrix-v0.5.0-nixl-0.7.1-20251123
+quay.io/kuberay/operator:v1.6.2
