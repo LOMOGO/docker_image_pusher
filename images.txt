@@ -1,3 +1,2 @@
-ghcr.io/kedacore/keda:2.14.1
-ghcr.io/kedacore/keda-metrics-apiserver:2.14.1
-ghcr.io/kedacore/keda-admission-webhooks:2.14.1
+docker.io/library/mysql:8.0.26
+docker.io/library/redis:6.2.6
